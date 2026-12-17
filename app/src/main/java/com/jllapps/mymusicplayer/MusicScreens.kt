@@ -144,7 +144,7 @@ fun HomeScreen(
                 }
                 Spacer(Modifier.width(12.dp))
                 Column {
-                    Text("Good evening, Jalal", fontSize = 22.sp, fontWeight = FontWeight.Bold, color = TextPrimary)
+                    Text("Good evening, player", fontSize = 22.sp, fontWeight = FontWeight.Bold, color = TextPrimary)
                     Text("Ready for your session", fontSize = 13.sp, color = TextSecondary)
                 }
             }
